@@ -1,3 +1,7 @@
+#############
+Outline
+#############
+
 Chapter 1
 - We meet Nick, Tom, Daisy, and jordan
 The character of Jay Gatsby has been 
@@ -23,4 +27,7 @@ that Gatsby functions as a cipher because
    "latest America",[13] Gatsby's rise 
    triggers status anxieties typical of 
    the 1920s era, involving xenophobia 
+  
+  
+  
    and anti-immigrant sentiment.cvvc
